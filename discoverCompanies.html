@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Companies | RecruitPro</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #2b2d31;
+        color: white;
+      }
+
+      /* Header */
+      header {
+        background-color: #1f2023;
+        padding: 1em;
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-weight: bold;
+        font-size: 1.5em;
+        color: #f8f8f8;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #e0e0e0;
+      }
+
+      /* Main content */
+      main {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #f8f8f8;
+      }
+
+      /* Company grid */
+      .company-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .company-card {
+        background-color: #1f2023;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #444;
+        transition:
+          transform 0.3s,
+          background-color 0.3s;
+        cursor: pointer;
+        text-align: center;
+      }
+
+      .company-card:hover {
+        transform: translateY(-5px);
+        background-color: #292b2f;
+      }
+
+      .company-logo {
+        width: 80px;
+        height: 80px;
+        background-color: #3a3b3e;
+        border-radius: 50%;
+        margin: 0 auto 15px auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2em;
+        color: #ccc;
+      }
+
+      .company-card h3 {
+        margin-bottom: 5px;
+        color: #00bfff;
+      }
+
+      .industry {
+        font-size: 0.9em;
+        color: #aaa;
+        margin-bottom: 10px;
+      }
+
+      .company-card p {
+        font-size: 0.9em;
+        color: #ccc;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 60px;
+        padding: 20px;
+        background-color: #1f2023;
+        text-align: center;
+        color: #ccc;
+      }
+
+      /* Responsive */
+      @media (max-width: 600px) {
+        header {
+          text-align: center;
+        }
+        nav {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="logo">JobFinder</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="./login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h2>Discover Companies</h2>
+      <div class="company-grid">
+        <div class="company-card">
+          <div class="company-logo">IT</div>
+          <h3>TechNova Solutions</h3>
+          <div class="industry">Information Technology</div>
+          <p>
+            Specializing in cloud services, AI, and enterprise software
+            solutions.
+          </p>
+        </div>
+        <div class="company-card">
+          <div class="company-logo">HC</div>
+          <h3>Medicare Plus</h3>
+          <div class="industry">Healthcare</div>
+          <p>
+            Providing top-notch medical facilities and healthcare innovations.
+          </p>
+        </div>
+        <div class="company-card">
+          <div class="company-logo">ED</div>
+          <h3>BrightFuture Academy</h3>
+          <div class="industry">Education</div>
+          <p>
+            Committed to delivering world-class education and research programs.
+          </p>
+        </div>
+        <div class="company-card">
+          <div class="company-logo">FN</div>
+          <h3>GlobalFin Group</h3>
+          <div class="industry">Finance</div>
+          <p>
+            Offering banking, investment, and financial advisory services
+            worldwide.
+          </p>
+        </div>
+        <div class="company-card">
+          <div class="company-logo">EN</div>
+          <h3>BuildPro Engineering</h3>
+          <div class="industry">Engineering</div>
+          <p>
+            Experts in infrastructure, construction, and industrial design
+            projects.
+          </p>
+        </div>
+        <div class="company-card">
+          <div class="company-logo">MK</div>
+          <h3>AdSpark Media</h3>
+          <div class="industry">Marketing</div>
+          <p>
+            Creative marketing agency focused on brand strategy and digital ads.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer>&copy; 2025 JobFinder. All Rights Reserved.</footer>
+  </body>
+</html>

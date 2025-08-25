@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobFinder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="logo">JobFinder</div>
+        <nav>
+          <a href="./login.html">Login</a>
+          <a href="./findjob.html">Find Jobs</a>
+          <a href="./employer.html">Employer Side</a>
+          <a href="./discoverCompanies.html">Discover Companies</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h1>Find Your Dream Job</h1>
+
+      <div class="search-form">
+        <input type="text" id="jobTitle" placeholder="Job title" />
+        <input type="text" id="location" placeholder="Location" />
+        <select id="filters">
+          <option>Filters ▼</option>
+          <option value="remote">Remote</option>
+          <option value="fulltime">Full-time</option>
+        </select>
+
+        <div class="button-group">
+          <button id="useLocation">Use My Location</button>
+          <button id="searchButton">Search</button>
+          <button id="uploadCV">Upload CV</button>
+        </div>
+      </div>
+
+      <div class="homepage-image">
+        <img src="./homePageImg.png" alt="Job Search Illustration" />
+      </div>
+
+      <p class="intro-text fade-in">
+        At <strong>JobFinder</strong>, we connect talented professionals with
+        top companies worldwide. Create your free account, upload your resume,
+        and start applying today. Whether you're looking for remote work, summer
+        jobs, or a full-time career, our platform makes finding your dream job
+        easier than ever.
+      </p>
+    </main>
+
+    <footer>
+      <p><strong>JobFinder</strong> - Empowering your career journey.</p>
+      <p>
+        We connect talent with opportunity. Explore thousands of jobs from top
+        companies around the world.
+      </p>
+      <p>Contact: info@jobfinder.com | +123 456 789</p>
+      <div class="social-icons">
+        <img src="./facebook.svg" alt="Facebook" />
+        <img src="./twitter.svg" alt="Twitter" />
+        <img src="./linkedin.svg" alt="LinkedIn" />
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

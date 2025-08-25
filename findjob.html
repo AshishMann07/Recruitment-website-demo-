@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find Jobs | RecruitPro</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #2b2d31;
+        color: white;
+      }
+
+      /* Header */
+      header {
+        background-color: #1f2023;
+        padding: 1em;
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-weight: bold;
+        font-size: 1.5em;
+        color: #f8f8f8;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #e0e0e0;
+      }
+
+      /* Main content */
+      main {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #f8f8f8;
+      }
+
+      /* Job sector grid */
+      .sector-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+      }
+
+      .sector-card {
+        background-color: #1f2023;
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        border: 1px solid #444;
+        transition:
+          transform 0.3s,
+          background-color 0.3s;
+        cursor: pointer;
+      }
+
+      .sector-card:hover {
+        transform: translateY(-5px);
+        background-color: #292b2f;
+      }
+
+      .sector-card h3 {
+        margin-bottom: 10px;
+        color: #00bfff;
+      }
+
+      .sector-card p {
+        font-size: 0.9em;
+        color: #ccc;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 60px;
+        padding: 20px;
+        background-color: #1f2023;
+        text-align: center;
+        color: #ccc;
+      }
+
+      /* Responsive */
+      @media (max-width: 600px) {
+        header {
+          text-align: center;
+        }
+        nav {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="logo">JobFinder</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="./login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h2>Find Jobs by Sector</h2>
+      <div class="sector-grid">
+        <div class="sector-card">
+          <h3>Information Technology</h3>
+          <p>Software development, networking, cybersecurity, and more.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Healthcare</h3>
+          <p>Medical, nursing, pharmacy, and allied health roles.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Education</h3>
+          <p>Teaching, academic research, and school administration.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Finance & Accounting</h3>
+          <p>Banking, auditing, investment, and corporate finance.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Engineering</h3>
+          <p>Civil, mechanical, electrical, and chemical engineering jobs.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Marketing & Sales</h3>
+          <p>Advertising, digital marketing, and sales management.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Hospitality & Tourism</h3>
+          <p>Hotels, restaurants, travel agencies, and tourism services.</p>
+        </div>
+        <div class="sector-card">
+          <h3>Logistics & Supply Chain</h3>
+          <p>Warehousing, procurement, shipping, and distribution.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>&copy; 2025 JobFinder. All Rights Reserved.</footer>
+  </body>
+</html>

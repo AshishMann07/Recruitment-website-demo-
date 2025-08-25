@@ -1,0 +1,232 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #2b2d31;
+  color: white;
+}
+
+/* Header */
+header {
+  background-color: #1f2023;
+  padding: 1em;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+
+.intro-text {
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  font-size: 1.1em;
+  line-height: 1.5;
+  color: #ddd;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5em;
+  color: #f8f8f8;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #e0e0e0;
+}
+
+/* Main content */
+main {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+.search-form input,
+.search-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white; /* White inside */
+  color: #222; /* Dark text for readability */
+  width: 200px;
+}
+
+/* Placeholder styling */
+.search-form input::placeholder,
+.search-form select {
+  color: #666;
+}
+
+/* Focus effect for better UX */
+.search-form input:focus,
+.search-form select:focus {
+  border-color: #00bfff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 191, 255, 0.5);
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  padding: 12px 20px;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+#uploadCV {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+#uploadCV:hover {
+  background-color: #218838;
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  background-color: #1f2023;
+  text-align: center;
+  color: #ccc;
+}
+
+.social-icons img {
+  width: 30px;
+  margin: 5px;
+}
+
+/* Homepage image */
+.homepage-image {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.homepage-image img {
+  max-width: 40%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Login form styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background-color: #3a3b3e;
+  color: white;
+}
+
+.login-form button {
+  width: 100%;
+  background-color: #444;
+  border: none;
+}
+
+.login-form button:hover {
+  background-color: #555;
+}
+
+.login-form p a {
+  color: #00bfff;
+  text-decoration: none;
+}
+
+/* RESPONSIVENESS */
+
+/* Tablets and small laptops */
+/* Tablets and small desktops */
+/* Tablets and below */
+@media (max-width: 992px) {
+  nav a {
+    margin: 5px;
+  }
+  .search-form input,
+  .search-form select {
+    width: 45%;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  header {
+    text-align: center;
+  }
+
+  /* Hide filter option for small screens */
+  .filter-option {
+    display: none;
+  }
+
+  /* Scrollable nav on mobile */
+  .nav nav {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav nav a {
+    white-space: nowrap;
+    padding: 10px;
+    flex-shrink: 0; /* prevent links from squishing */
+  }
+  .nav nav::-webkit-scrollbar {
+    display: none; /* hide scrollbar for cleaner look */
+  }
+
+  /* Ensure form is mobile-friendly */
+  .search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+}

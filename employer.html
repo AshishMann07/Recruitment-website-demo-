@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employer-Side | Job Finder</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #2b2d31;
+        color: white;
+      }
+
+      /* Header */
+      header {
+        background-color: #1f2023;
+        padding: 1em;
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-weight: bold;
+        font-size: 1.5em;
+        color: #f8f8f8;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #e0e0e0;
+      }
+
+      /* Main content */
+      main {
+        max-width: 700px;
+        background-color: #1f2023;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 8px;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #f8f8f8;
+      }
+
+      label {
+        display: block;
+        margin-top: 1rem;
+        font-weight: bold;
+        color: #ddd;
+      }
+
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 12px;
+        margin-top: 0.3rem;
+        border: 1px solid #888;
+        border-radius: 6px;
+        background-color: #3a3b3e;
+        color: white;
+        font-size: 1rem;
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+
+      input:focus,
+      textarea:focus,
+      select:focus {
+        border-color: #00bfff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(0, 191, 255, 0.5);
+      }
+
+      button {
+        display: block;
+        width: 100%;
+        margin-top: 1.5rem;
+        padding: 12px;
+        background-color: #00bfff;
+        color: white;
+        font-size: 1.1rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      button:hover {
+        background-color: #009acd;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 60px;
+        padding: 20px;
+        background-color: #1f2023;
+        text-align: center;
+        color: #ccc;
+      }
+
+      /* Responsive */
+      @media (max-width: 600px) {
+        header {
+          text-align: center;
+        }
+        nav {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="logo">JobFinder</div>
+        <nav>
+          <a href="./index.html">Home</a>
+          <a href="./login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h2>Post a Job</h2>
+      <form action="#" method="POST">
+        <label for="company">Company Name</label>
+        <input
+          type="text"
+          id="company"
+          name="company"
+          placeholder="Enter your company name"
+          required
+        />
+
+        <label for="title">Job Title</label>
+        <input
+          type="text"
+          id="title"
+          name="title"
+          placeholder="Enter the job title"
+          required
+        />
+
+        <label for="description">Job Description</label>
+        <textarea
+          id="description"
+          name="description"
+          placeholder="Describe the role, requirements, and responsibilities"
+          required
+        ></textarea>
+
+        <label for="location">Location</label>
+        <input
+          type="text"
+          id="location"
+          name="location"
+          placeholder="City, State, or Remote"
+          required
+        />
+
+        <label for="salary">Salary Range</label>
+        <input
+          type="text"
+          id="salary"
+          name="salary"
+          placeholder="e.g. $50,000 - $70,000"
+        />
+
+        <label for="deadline">Application Deadline</label>
+        <input type="date" id="deadline" name="deadline" required />
+
+        <label for="jobType">Job Type</label>
+        <select id="jobType" name="jobType" required>
+          <option value="">Select job type</option>
+          <option value="full-time">Full-Time</option>
+          <option value="part-time">Part-Time</option>
+          <option value="contract">Contract</option>
+          <option value="internship">Internship</option>
+        </select>
+
+        <button type="submit">Post Job</button>
+      </form>
+    </main>
+
+    <footer>&copy; 2025 JobFinder. All Rights Reserved.</footer>
+  </body>
+</html>
